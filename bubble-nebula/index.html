@@ -2,12 +2,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>The Bubble Nebula · Deep Sky from the Backyard</title>
 <meta name="description" content="A shell of gas blown by the fierce stellar wind of a single massive, hot star (BD+60°2522). The bubble&#x27;s edge was crisp after just one minute of live stacking."><meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="../style.css"></head><body><nav class="top"><a href="../">← Deep Sky from the Backyard</a><span>3 / 11</span></nav>
-<article class="piece"><div class="frame"><a href="../img/bubble-nebula.jpg"><img src="../img/bubble-nebula.jpg"
- width="1350" height="2400" alt="The Bubble Nebula"></a></div>
+<article class="piece"><div><div class="views" role="group" aria-label="Choose a view"><button type="button" aria-pressed="true" data-src="../img/bubble-nebula.jpg" onclick="view(this)">Natural color</button><button type="button" aria-pressed="false" data-src="../img/bubble-nebula-c0r.jpg" onclick="view(this)">Hydrogen + oxygen (HOO)</button></div><div class="frame"><a id="mainlink" href="../img/bubble-nebula.jpg"><img id="mainimg" src="../img/bubble-nebula.jpg"
+ width="1350" height="2400" alt="The Bubble Nebula"></a></div><p class="vnote">Hydrogen + oxygen: each element's light mapped to its own color (hydrogen red, oxygen teal), like Hubble's pictures. It shows where each gas glows, not what the eye would see. <a href="#cmp">Compare them with the slider ↓</a></p></div>
 <div class="side"><div class="eyebrow">December 8, 2026</div><h1>The Bubble Nebula</h1><p class="cat">NGC 7635 · Cassiopeia</p>
 <p>A shell of gas blown by the fierce stellar wind of a single massive, hot star (BD+60°2522). The bubble&#x27;s edge was crisp after just one minute of live stacking.</p><p>After an hour, its neighbors came out too: the star cluster M52 on the right edge and the nebula NGC 7538 at lower left.</p><dl><dt>Distance</dt><dd>about 7,100 light-years</dd><dt>Exposure</dt><dd>360 × 10 s = 60 minutes</dd>
 <dt>Filter</dt><dd>Light-pollution (dual-band)</dd><dt>Telescope</dt><dd>Seestar S50 Pro, 50 mm f/5</dd><dt>Sky</dt><dd>Suburban, Bortle 6–7 (Pittsburgh area)</dd></dl>
-<a class="full" href="../img/bubble-nebula.jpg">Open full size →</a></div></article><section class="compare"><h2>Natural color vs. hydrogen + oxygen (HOO)</h2>
+<a class="full" href="../img/bubble-nebula.jpg">Open full size →</a></div></article><section class="compare" id="cmp"><h2>Natural color vs. hydrogen + oxygen (HOO)</h2>
 <p>My light-pollution filter lets through only two narrow colors of light: deep red from hydrogen (H-alpha, 656 nm) and teal from oxygen (OIII, 501 nm). The camera&#x27;s red pixels record mostly the hydrogen; its green and blue pixels, the oxygen.</p><p>For the right side I split every one of the 10-second frames into those two channels, stacked each one separately in Siril (free astronomy software), and recombined them: hydrogen as red, oxygen as teal. It&#x27;s a mapped-color image, like Hubble&#x27;s famous ones: it shows where each element glows, not what your eye would see.</p><p>Not much changes here, and that&#x27;s the result: the Bubble and its surroundings glow almost entirely in hydrogen.</p>
 <div class="slider" style="--pos:50%;--ar:1350/2400;width:min(100%,calc(80vh*1350/2400))"><img src="../img/bubble-nebula.jpg" alt="Natural color">
 <img class="after" src="../img/bubble-nebula-c0r.jpg" alt="HOO"><div class="bar"></div>
@@ -15,4 +15,6 @@
 <input type="range" min="0" max="100" value="50" aria-label="Compare Natural color and HOO"
  oninput="this.parentNode.style.setProperty('--pos',this.value+'%')"></div></section>
 <div class="pager"><a href="../heart-nebula/">← Previous<b>The Heart Nebula</b></a>
-<a href="../ngc-891/" style="text-align:right">Next →<b>NGC 891, an edge-on spiral</b></a></div></body></html>
+<a href="../ngc-891/" style="text-align:right">Next →<b>NGC 891, an edge-on spiral</b></a></div><script>function view(b){var s=b.dataset.src;document.getElementById('mainimg').src=s;
+document.getElementById('mainlink').href=s;b.parentNode.querySelectorAll('button').forEach(function(x){
+x.setAttribute('aria-pressed',x===b?'true':'false')})}</script></body></html>

@@ -18,6 +18,14 @@ header.site p{color:var(--dim);max-width:720px;margin:6px 0}
 .card:hover img{transform:scale(1.025);filter:brightness(1.05)}
 .card .cap{position:absolute;inset:auto 0 0 0;padding:44px 18px 14px;background:linear-gradient(transparent,#000c)}
 .card .cap h2{margin:0;font-size:22px}.card .cap span{font-size:13px;color:var(--dim)}
+.card .alt{position:absolute;top:0;left:0;opacity:0;transition:opacity .5s ease,transform .6s ease}
+.card:hover .alt,.card:focus .alt{opacity:1}
+.card .tag.hoo{left:auto;right:12px;color:#7fe0d4;border-color:#7fe0d455}
+.views{display:flex;gap:8px;margin:0 0 10px}
+.views button{font:13px/1 system-ui,sans-serif;letter-spacing:.06em;color:var(--dim);background:var(--panel);
+ border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer}
+.views button[aria-pressed=true]{color:#06080c;background:#e8e6e1;border-color:#e8e6e1}
+.vnote{font-size:13px;color:var(--dim);margin:10px 2px 0}.vnote a{color:var(--glow)}
 .card .tag{position:absolute;top:12px;left:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
  background:#000a;border:1px solid #ffffff22;padding:4px 9px;border-radius:99px}
 footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding:28px 6vw 50px;max-width:1500px;margin:auto}
