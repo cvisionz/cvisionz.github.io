@@ -26,7 +26,7 @@ nav.top a{text-decoration:none}nav.top a:hover{color:var(--text)}
 .piece{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:44px;padding:0 5vw 60px;max-width:1700px;margin:auto}
 @media(max-width:1000px){.piece{grid-template-columns:1fr}}
 .frame{background:#000;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.frame img{margin:auto;max-height:86vh;width:auto}
+.frame img{margin:auto;max-height:86vh;width:auto;height:auto}
 .side h1{font-size:42px;line-height:1.1;margin:8px 0 6px}.side .cat{color:var(--dim);margin:0 0 22px}
 .side p{margin:0 0 16px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:14px;border-top:1px solid var(--line);
